@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <!-- META TAG UNTUK MENCEGAH ZOOM -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Victoria Mobile - Login</title>
+    <style>
+        /* --- RESET & GLOBAL STYLES --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html, body {
+            background-color: #f5f5f5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            touch-action: pan-x pan-y;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* --- GAYA HALAMAN LOGIN --- */
+        .login-bg {
+            background-image: url('assets/1796022228957.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-color: #d81d4e; 
+            
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            width: 100%;
+        }
+
+        .login-header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            color: white;
+            font-size: 12px;
+        }
+
+        .id-badge {
+            border: 1px solid white;
+            border-radius: 15px;
+            padding: 2px 8px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* AREA LOGO */
+        .logo-area {
+            text-align: center;
+            margin-top: 60px;
+            margin-bottom: 150px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo-area img {
+            width: 250px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .bottom-sheet {
+            background-color: white;
+            border-radius: 30px 30px 0 0;
+            padding: 25px 20px 10px 20px; 
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            
+            /* --- TAMBAHAN GARIS DETAIL KUNING --- */
+            border-top: 5px solid #f5b027; 
+        }
+
+        .quick-access-btn {
+            border: 2px solid #b5185a;
+            color: #b5185a;
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            cursor: pointer;
+        }
+
+        .login-actions {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        /* --- UPDATE CSS UNTUK TOMBOL MASUK (LINK) --- */
+        .btn-masuk {
+            flex: 1;
+            background: linear-gradient(to right, #d81d4e, #8a1059);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            
+            /* Tambahan agar link berperilaku seperti tombol */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none; 
+            transition: opacity 0.2s ease;
+        }
+
+        .btn-masuk:hover {
+            opacity: 0.9; /* Efek sedikit pudar saat di-hover */
+        }
+
+        .btn-scan {
+            width: 55px;
+            border: 2px solid #8a1059;
+            background: white;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+        
+        .btn-scan img {
+            width: 24px;
+            height: 24px;
+        }
+
+        .register-text {
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .register-text span {
+            color: #b5185a;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* --- AREA FOOTER MENGGUNAKAN 1 GAMBAR UTUH --- */
+        .login-footer-image {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .login-footer-image img {
+            width: 100%; 
+            max-width: 400px; 
+            height: auto;
+            object-fit: contain;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="login-bg">
+        
+        <div class="login-header">
+            <span>v 1.1.44</span>
+            <div class="id-badge">
+                ID <span style="font-size: 16px;">🔘</span>
+            </div>
+        </div>
+
+        <!-- LOGO -->
+        <div class="logo-area">
+            <img src="https://victoria-bantuan.netlify.app/assets/Picsart_26-11-30_14-12-04-711.png" alt="Victoria Logo">
+        </div>
+
+        <div class="bottom-sheet">
+            <button class="quick-access-btn">Aktifkan Akses Cepat</button>
+            
+            <div class="login-actions">
+                <!-- PERUBAHAN: Tombol Masuk diubah menjadi tag <a> yang mengarah ke login.html -->
+                <a href="login.html" class="btn-masuk">Masuk</a>
+                
+                <button class="btn-scan">
+                    <img src="https://victoria-bantuan.netlify.app/assets/IMG_20261130_144226.png" alt="Scan">
+                </button>
+            </div>
+
+            <p class="register-text">
+                <span>Registrasi</span> atau <span>Buka Rekening</span>
+            </p>
+
+            <!-- FOOTER MENGGUNAKAN GAMBAR ASLI DARI ANDA -->
+            <div class="login-footer-image">
+                <img src="https://victoria-bantuan.netlify.app/assets/IMG_20261130_141527.jpg" alt="Fitur Tambahan">
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
